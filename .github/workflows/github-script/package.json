@@ -1,5 +1,0 @@
-{
-  "dependencies": {
-    "@actions/github-script": "github:actions/github-script#v9.0.0"
-  }
-}

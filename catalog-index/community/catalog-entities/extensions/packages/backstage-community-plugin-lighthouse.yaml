@@ -1,0 +1,31 @@
+apiVersion: extensions.backstage.io/v1alpha1
+kind: Package
+metadata:
+  name: backstage-community-plugin-lighthouse
+  namespace: rhdh
+  title: Lighthouse
+  links:
+    - url: https://red.ht/rhdh
+      title: Homepage
+    - url: https://github.com/backstage/community-plugins/issues
+      title: Bugs
+    - title: Source Code
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/lighthouse
+  annotations:
+    backstage.io/source-location: url:https://github.com/backstage/community-plugins/tree/main/workspaces/lighthouse
+  tags: []
+spec:
+  packageName: '@backstage-community/plugin-lighthouse'
+  # Tag: bs_1.57.1__0.29.0
+  dynamicArtifact: "oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-lighthouse@sha256:0bba624c185d599cf3c9f84c71679ebc9eff16a9876c233d2a223aa49ed7e36a"
+  version: 0.29.0
+  backstage:
+    role: frontend-plugin
+    supportedVersions: 1.57.1
+  author: Red Hat
+  support: community
+  lifecycle: active
+  partOf:
+    - lighthouse
+  appConfigNotRequired: true
+  appConfigExamples: []

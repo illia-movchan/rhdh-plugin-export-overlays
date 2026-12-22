@@ -1,0 +1,7 @@
+{
+  "backstage-community-plugin-scaffolder-backend-module-quay": {
+    "workspacePath": "quay/plugins/quay-actions",
+    "support": "community",
+    "registryReference": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay:bs_1.57.4__2.24.0"
+  }
+}

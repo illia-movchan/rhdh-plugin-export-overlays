@@ -1,0 +1,30 @@
+apiVersion: extensions.backstage.io/v1alpha1
+kind: Package
+metadata:
+  name: backstage-community-plugin-servicenow
+  namespace: rhdh
+  title: "ServiceNow Frontend"
+  links:
+    - url: https://red.ht/rhdh
+      title: Homepage
+    - url: https://issues.redhat.com/browse/RHDHBUGS
+      title: "Report issues here. Note: Customers of Red Hat Developer Hub should raise a Red Hat support case instead."
+    - title: Source Code
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/servicenow/plugins/servicenow
+  annotations:
+    backstage.io/source-location: url:https://github.com/backstage/community-plugins/tree/main/workspaces/servicenow/plugins/servicenow
+  tags: []
+spec:
+  packageName: "@backstage-community/plugin-servicenow"
+  dynamicArtifact: oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-servicenow:bs_1.58.0__1.18.0
+  version: 1.18.0
+  backstage:
+    role: frontend-plugin
+    supportedVersions: 1.58.0
+  author: Red Hat
+  support: community
+  lifecycle: active
+  partOf:
+    - servicenow
+  appConfigNotRequired: true
+  appConfigExamples: []

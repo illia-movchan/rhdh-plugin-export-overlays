@@ -1,0 +1,1180 @@
+{
+  "metadata": {},
+  "plugins": {
+    "backstage-community-plugin-3scale-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-3scale-backend:bs_1.57.1__3.18.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:f0bd2bd6b8e0883dc796a8933378297789eec69b62a818be71789f9119da715f"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-3scale-backend': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-3scale-backend",
+      "version": "3.18.0",
+      "workspace": "3scale",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-acr": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-acr:bs_1.58.0__1.31.0"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:6fedaf9b6dc23794b4d131c782d6e142de72b53c86f4bdc2a3b58d0b57a8b92e"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        }
+      },
+      "package": "@backstage-community/plugin-acr",
+      "version": "1.31.0",
+      "workspace": "acr",
+      "overall": "pass"
+    },
+    "apic-backstage": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/apic-backstage:bs_1.54.6__1.0.4",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.6"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:bb9798cf95a88c9e2dff7f74ca88318f93603e77bd9a633f186fcb04334e073e"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'apic-backstage': Backstage version mismatch (workspace 1.54.6, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "apic-backstage",
+      "version": "1.0.4",
+      "workspace": "apiconnect",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-argocd-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd-backend:bs_1.57.4__1.9.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd-backend:bs_1.57.4__1.9.0"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd-backend:bs_1.57.4__1.9.0"
+        },
+        "validate": {
+          "status": "fail",
+          "errors": [
+            "[unresolved-image] 'backstage-community-plugin-argocd-backend' was never resolved in the registry (plugin_builds/ has no digest)"
+          ],
+          "reason": "[unresolved-image] 'backstage-community-plugin-argocd-backend' was never resolved in the registry (plugin_builds/ has no digest)",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-argocd-backend': Backstage version mismatch (workspace 1.57.4, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-argocd-backend",
+      "version": "1.9.0",
+      "workspace": "argocd",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-argocd": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd:bs_1.57.4__3.3.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd:bs_1.57.4__3.3.0"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-argocd:bs_1.57.4__3.3.0"
+        },
+        "validate": {
+          "status": "fail",
+          "errors": [
+            "[unresolved-image] 'backstage-community-plugin-argocd' was never resolved in the registry (plugin_builds/ has no digest)"
+          ],
+          "reason": "[unresolved-image] 'backstage-community-plugin-argocd' was never resolved in the registry (plugin_builds/ has no digest)",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-argocd': Backstage version mismatch (workspace 1.57.4, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-argocd",
+      "version": "3.3.0",
+      "workspace": "argocd",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-azure-devops-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-azure-devops-backend:bs_1.57.1__0.36.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:131e32332a4d0685f78e63449b298d5b8e415694e25febb48c7110f085735185"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-azure-devops-backend': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-azure-devops-backend",
+      "version": "0.36.0",
+      "workspace": "azure-devops",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-azure-devops": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-azure-devops:bs_1.57.1__0.38.2",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:167fda10cf8699e517e8a47885a60c1918e583cddfec3940581b9965ce63ac05"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-azure-devops': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-azure-devops",
+      "version": "0.38.2",
+      "workspace": "azure-devops",
+      "overall": "pass"
+    },
+    "backstage-plugin-catalog-backend-module-bitbucket-cloud": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-cloud:bs_1.54.9__0.5.14",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:6a522724f6a2452a049b8580ac0f64b749706cead993fe15f3283149f9623afc"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-plugin-catalog-backend-module-bitbucket-cloud': Backstage version mismatch (workspace 1.54.9, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage/plugin-catalog-backend-module-bitbucket-cloud",
+      "version": "0.5.14",
+      "workspace": "backstage",
+      "overall": "pass"
+    },
+    "backstage-plugin-catalog-backend-module-bitbucket-server": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-bitbucket-server:bs_1.54.9__0.5.14",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:4e4efa653fd2b3d6faf621c6df0100aae09eae571213fde8e78c9af5ebac6422"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-plugin-catalog-backend-module-bitbucket-server': Backstage version mismatch (workspace 1.54.9, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage/plugin-catalog-backend-module-bitbucket-server",
+      "version": "0.5.14",
+      "workspace": "backstage",
+      "overall": "pass"
+    },
+    "backstage-plugin-scaffolder-backend-module-azure": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-azure:bs_1.54.9__0.2.25",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:5240ac1706a59b01718ee4e6e0365923b091c45061f13211aba15168b16a838f"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-plugin-scaffolder-backend-module-azure': Backstage version mismatch (workspace 1.54.9, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage/plugin-scaffolder-backend-module-azure",
+      "version": "0.2.25",
+      "workspace": "backstage",
+      "overall": "pass"
+    },
+    "backstage-plugin-scaffolder-backend-module-bitbucket-cloud": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-bitbucket-cloud:bs_1.54.9__0.3.10",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:8798b4295190d1bc2ced82952817b67d94295dd3b9bc6d35fab02233ba3b9cba"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-plugin-scaffolder-backend-module-bitbucket-cloud': Backstage version mismatch (workspace 1.54.9, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage/plugin-scaffolder-backend-module-bitbucket-cloud",
+      "version": "0.3.10",
+      "workspace": "backstage",
+      "overall": "pass"
+    },
+    "backstage-plugin-scaffolder-backend-module-bitbucket-server": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-bitbucket-server:bs_1.54.9__0.2.25",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:a707fca30c2cfa79b61f56a7e98c10a7e4e3fab511e5203886a8ef8273cd11cd"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-plugin-scaffolder-backend-module-bitbucket-server': Backstage version mismatch (workspace 1.54.9, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage/plugin-scaffolder-backend-module-bitbucket-server",
+      "version": "0.2.25",
+      "workspace": "backstage",
+      "overall": "pass"
+    },
+    "backstage-plugin-scaffolder-backend-module-gerrit": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-gerrit:bs_1.54.9__0.2.24",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:a6db9196ee70e656ccf1500b82501f98fb227145c5dd408aa0309affa51fb2e3"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-plugin-scaffolder-backend-module-gerrit': Backstage version mismatch (workspace 1.54.9, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage/plugin-scaffolder-backend-module-gerrit",
+      "version": "0.2.24",
+      "workspace": "backstage",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-dynatrace": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-dynatrace:bs_1.57.1__11.0.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:ef28383268cf82be46a1cff0130df5c3c019b0b15e386b610067162d18ba050d"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-dynatrace': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-dynatrace",
+      "version": "11.0.0",
+      "workspace": "dynatrace",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-github-actions": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-github-actions:bs_1.57.1__1.7.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:5c798ff57a63b587b4ab94bbb52459d736ce553894393509b58e7014be1f22e3"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-github-actions': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-github-actions",
+      "version": "1.7.1",
+      "workspace": "github",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-github-issues": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-github-issues:bs_1.57.1__1.7.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:1b0e2114f79c91ffedf90cb730dec6df3f1788ebe1c0c2c4efbf4dd2b619f47f"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-github-issues': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-github-issues",
+      "version": "1.7.1",
+      "workspace": "github",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-jenkins-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jenkins-backend:bs_1.57.1__0.34.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:1102753c3be725add8836d7185894a76729953967065ceb22632db5571663acc"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-jenkins-backend': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-jenkins-backend",
+      "version": "0.34.0",
+      "workspace": "jenkins",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-jenkins": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jenkins:bs_1.57.1__0.37.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:2aa2e5d1f28d3466280ce60ea7a18aa5804eebee79f93c9e550b97b12f558a45"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-jenkins': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-jenkins",
+      "version": "0.37.1",
+      "workspace": "jenkins",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-jfrog-artifactory": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jfrog-artifactory:bs_1.58.0__2.3.0"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:003f04ba24c613c62b0efe352ac616a6a2aa6501dee1b1f63fb1e530251b88fd"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        }
+      },
+      "package": "@backstage-community/plugin-jfrog-artifactory",
+      "version": "2.3.0",
+      "workspace": "jfrog-artifactory",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-lighthouse": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-lighthouse:bs_1.57.1__0.29.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:0bba624c185d599cf3c9f84c71679ebc9eff16a9876c233d2a223aa49ed7e36a"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-lighthouse': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-lighthouse",
+      "version": "0.29.0",
+      "workspace": "lighthouse",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-nexus-repository-manager": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-nexus-repository-manager:bs_1.58.0__1.30.0"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:6f5dcbf9a8f7c096424d27d064b7e17f49935c68a41ce110fb3d881a108cd52c"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        }
+      },
+      "package": "@backstage-community/plugin-nexus-repository-manager",
+      "version": "1.30.0",
+      "workspace": "nexus-repository-manager",
+      "overall": "pass"
+    },
+    "pagerduty-backstage-plugin-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin-backend:bs_1.57.1__0.14.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:ebd9e459396a4a0a8e26ff68f78210bfcd0ff414f707421d40ca379a818c5833"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'pagerduty-backstage-plugin-backend': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@pagerduty/backstage-plugin-backend",
+      "version": "0.14.0",
+      "workspace": "pagerduty",
+      "overall": "pass"
+    },
+    "pagerduty-backstage-plugin": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin:bs_1.57.1__0.21.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:847b13fa1e9fa7a067a4ee2e9cc9524d7f7363c08185f634e291b6b6ffcd5bb6"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'pagerduty-backstage-plugin': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@pagerduty/backstage-plugin",
+      "version": "0.21.1",
+      "workspace": "pagerduty",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-quay-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.57.4__1.20.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.57.4__1.20.0"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay-backend:bs_1.57.4__1.20.0"
+        },
+        "validate": {
+          "status": "fail",
+          "errors": [
+            "[unresolved-image] 'backstage-community-plugin-quay-backend' was never resolved in the registry (plugin_builds/ has no digest)"
+          ],
+          "reason": "[unresolved-image] 'backstage-community-plugin-quay-backend' was never resolved in the registry (plugin_builds/ has no digest)",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-quay-backend': Backstage version mismatch (workspace 1.57.4, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-quay-backend",
+      "version": "1.20.0",
+      "workspace": "quay",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-quay": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay:bs_1.57.4__1.40.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay:bs_1.57.4__1.40.0"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-quay:bs_1.57.4__1.40.0"
+        },
+        "validate": {
+          "status": "fail",
+          "errors": [
+            "[unresolved-image] 'backstage-community-plugin-quay' was never resolved in the registry (plugin_builds/ has no digest)"
+          ],
+          "reason": "[unresolved-image] 'backstage-community-plugin-quay' was never resolved in the registry (plugin_builds/ has no digest)",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-quay': Backstage version mismatch (workspace 1.57.4, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-quay",
+      "version": "1.40.0",
+      "workspace": "quay",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-scaffolder-backend-module-quay": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay:bs_1.57.4__2.24.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay:bs_1.57.4__2.24.0"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-quay:bs_1.57.4__2.24.0"
+        },
+        "validate": {
+          "status": "fail",
+          "errors": [
+            "[unresolved-image] 'backstage-community-plugin-scaffolder-backend-module-quay' was never resolved in the registry (plugin_builds/ has no digest)"
+          ],
+          "reason": "[unresolved-image] 'backstage-community-plugin-scaffolder-backend-module-quay' was never resolved in the registry (plugin_builds/ has no digest)",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-scaffolder-backend-module-quay': Backstage version mismatch (workspace 1.57.4, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-scaffolder-backend-module-quay",
+      "version": "2.24.0",
+      "workspace": "quay",
+      "overall": "fail"
+    },
+    "roadiehq-backstage-plugin-argo-cd-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-argo-cd-backend:bs_1.54.6__4.9.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.6"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:20131731275d40035b17c29457d48e3ca8687db9fa38f8b080014b9de30b77ab"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'roadiehq-backstage-plugin-argo-cd-backend': Backstage version mismatch (workspace 1.54.6, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@roadiehq/backstage-plugin-argo-cd-backend",
+      "version": "4.9.0",
+      "workspace": "roadie-backstage-plugins",
+      "overall": "pass"
+    },
+    "roadiehq-backstage-plugin-datadog": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-datadog:bs_1.54.6__2.8.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.6"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:edf2a37a3aa471922567acad3ff9420d4592f1edfebb45f1dbbfef8c9ea44492"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'roadiehq-backstage-plugin-datadog': Backstage version mismatch (workspace 1.54.6, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@roadiehq/backstage-plugin-datadog",
+      "version": "2.8.0",
+      "workspace": "roadie-backstage-plugins",
+      "overall": "pass"
+    },
+    "roadiehq-backstage-plugin-github-insights": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-insights:bs_1.54.6__3.6.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.6"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:b085d8006bb4ea6664852be67a679b545f35d50044c9438ec6aed8f36c776974"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'roadiehq-backstage-plugin-github-insights': Backstage version mismatch (workspace 1.54.6, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@roadiehq/backstage-plugin-github-insights",
+      "version": "3.6.0",
+      "workspace": "roadie-backstage-plugins",
+      "overall": "pass"
+    },
+    "roadiehq-backstage-plugin-github-pull-requests": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-github-pull-requests:bs_1.54.6__3.9.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.6"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:9e11cb8682ec7a01f28cee8bd90ba36237aede29da6353f9e66e57ec1e4b575b"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'roadiehq-backstage-plugin-github-pull-requests': Backstage version mismatch (workspace 1.54.6, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@roadiehq/backstage-plugin-github-pull-requests",
+      "version": "3.9.0",
+      "workspace": "roadie-backstage-plugins",
+      "overall": "pass"
+    },
+    "roadiehq-scaffolder-backend-argocd": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-argocd:bs_1.54.6__1.9.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.6"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:811651bd693b880f8bf1f734e94c144e1f4af8d4d71a2966c664cca0d14d7423"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'roadiehq-scaffolder-backend-argocd': Backstage version mismatch (workspace 1.54.6, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@roadiehq/scaffolder-backend-argocd",
+      "version": "1.9.0",
+      "workspace": "roadie-backstage-plugins",
+      "overall": "pass"
+    },
+    "roadiehq-scaffolder-backend-module-utils": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-module-utils:bs_1.54.6__4.2.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.6"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:768914e3541bcaacc5c00e862ee4e987ccde22b493aff8e1d9a4a3534e05cf14"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'roadiehq-scaffolder-backend-module-utils': Backstage version mismatch (workspace 1.54.6, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@roadiehq/scaffolder-backend-module-utils",
+      "version": "4.2.1",
+      "workspace": "roadie-backstage-plugins",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-scaffolder-backend-module-servicenow": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-servicenow:bs_1.57.1__2.18.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:0838e8c514e15c6d422ec9a885e15cf3dfb51c960c92655a1485ebf6d2b15f82"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-scaffolder-backend-module-servicenow': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-scaffolder-backend-module-servicenow",
+      "version": "2.18.0",
+      "workspace": "scaffolder",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-scaffolder-backend-module-sonarqube": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-sonarqube:bs_1.57.1__2.18.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:25346ef90adbac21524cdc481a8ba9e95089ed966454c3efa2a55be239d2b90c"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-scaffolder-backend-module-sonarqube': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-scaffolder-backend-module-sonarqube",
+      "version": "2.18.0",
+      "workspace": "scaffolder",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-sonarqube-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube-backend:bs_1.57.1__1.5.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:3481e52ec94994e37355e39a892f04dfd720d6ab2e2e1b02ef8db83da9a9af1a"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-sonarqube-backend': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-sonarqube-backend",
+      "version": "1.5.0",
+      "workspace": "sonarqube",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-sonarqube": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube:bs_1.57.1__1.5.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:a2fc527a3a5a1a1bb40efc956ad936f83b47c651e75d3848121a5df4351f91c3"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        },
+        "validate": {
+          "status": "pass",
+          "warnings": [
+            "[backstage-version-mismatch] 'backstage-community-plugin-sonarqube': Backstage version mismatch (workspace 1.57.1, expected 1.58.0)"
+          ]
+        }
+      },
+      "package": "@backstage-community/plugin-sonarqube",
+      "version": "1.5.1",
+      "workspace": "sonarqube",
+      "overall": "pass"
+    },
+    "backstage-community-plugin-tekton": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tekton:bs_1.58.0__4.3.0"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:616c772af8aa3bfe7d5ec96b8f4d326d24fe29e8185a7392f65d6ad5e3ab0378"
+        },
+        "dpdy": {
+          "status": "skip"
+        },
+        "catalog-index": {
+          "status": "pass"
+        }
+      },
+      "package": "@backstage-community/plugin-tekton",
+      "version": "4.3.0",
+      "workspace": "tekton",
+      "overall": "pass"
+    }
+  },
+  "summary": {
+    "total": 37,
+    "succeeded": 32,
+    "failed": 5
+  },
+  "status": "partial"
+}

@@ -1,0 +1,31 @@
+apiVersion: extensions.backstage.io/v1alpha1
+kind: Package
+metadata:
+  name: backstage-community-plugin-github-actions
+  namespace: rhdh
+  title: "GitHub Actions"
+  links:
+    - url: https://red.ht/rhdh
+      title: Homepage
+    - url: https://github.com/backstage/community-plugins/issues
+      title: Bugs
+    - title: Source Code
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/github/plugins/github-actions
+  annotations:
+    backstage.io/source-location: url:https://github.com/backstage/community-plugins/tree/main/workspaces/github
+  tags: []
+spec:
+  packageName: "@backstage-community/plugin-github-actions"
+  # Tag: bs_1.57.1__1.7.1
+  dynamicArtifact: "oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-github-actions@sha256:5c798ff57a63b587b4ab94bbb52459d736ce553894393509b58e7014be1f22e3"
+  version: 1.7.1
+  backstage:
+    role: frontend-plugin
+    supportedVersions: 1.57.1
+  author: Red Hat
+  support: community
+  lifecycle: active
+  partOf:
+    - github-actions
+  appConfigNotRequired: true
+  appConfigExamples: []

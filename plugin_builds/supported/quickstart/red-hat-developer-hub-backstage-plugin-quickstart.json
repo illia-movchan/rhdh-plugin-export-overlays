@@ -1,0 +1,7 @@
+{
+  "red-hat-developer-hub-backstage-plugin-quickstart": {
+    "workspacePath": "quickstart/plugins/quickstart",
+    "support": "generally-available",
+    "registryReference": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-quickstart:bs_1.57.3__2.4.0"
+  }
+}

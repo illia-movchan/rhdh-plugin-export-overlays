@@ -1,0 +1,1597 @@
+{
+  "metadata": {},
+  "plugins": {
+    "red-hat-developer-hub-backstage-plugin-adoption-insights-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-adoption-insights-backend:bs_1.57.4__1.2.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-adoption-insights-backend:bs_1.57.4__1.2.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-adoption-insights-backend",
+      "version": "1.2.0",
+      "workspace": "adoption-insights",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-adoption-insights": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-adoption-insights:bs_1.57.4__1.2.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-adoption-insights:bs_1.57.4__1.2.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-adoption-insights",
+      "version": "1.2.0",
+      "workspace": "adoption-insights",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-analytics-module-adoption-insights": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-analytics-module-adoption-insights:bs_1.57.4__1.2.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-analytics-module-adoption-insights:bs_1.57.4__1.2.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-analytics-module-adoption-insights",
+      "version": "1.2.0",
+      "workspace": "adoption-insights",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-analytics-provider-segment": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-analytics-provider-segment:bs_1.57.1__2.2.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:eb5aa0789b3aa62a65e97a7e1b0dddfa022334b21fda392a64cfa28e705d769d"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-analytics-provider-segment",
+      "version": "2.2.0",
+      "workspace": "analytics",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-app-auth": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-app-auth:bs_1.57.4__1.4.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-app-auth:bs_1.57.4__1.4.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-app-auth",
+      "version": "1.4.0",
+      "workspace": "app-defaults",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-app-defaults": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-app-defaults:bs_1.57.4__2.1.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-app-defaults:bs_1.57.4__2.1.1"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-app-defaults",
+      "version": "2.1.1",
+      "workspace": "app-defaults",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-app-integrations": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-app-integrations:bs_1.57.4__1.3.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-app-integrations:bs_1.57.4__1.3.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-app-integrations",
+      "version": "1.3.0",
+      "workspace": "app-defaults",
+      "overall": "fail"
+    },
+    "backstage-plugin-auth-backend-module-github-provider": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-auth-backend-module-github-provider:bs_1.54.9__0.5.6",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:e8ecb2936bb56c435054d0de887fb8245c5a6e31af04e9c7ae7a5be0e7037451"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-auth-backend-module-github-provider",
+      "version": "0.5.6",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-auth-backend-module-gitlab-provider": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-auth-backend-module-gitlab-provider:bs_1.54.9__0.4.6",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:b620263c322483c5fd5e7a26206b78a45734526c0c8703486261271ce7afe88d"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-auth-backend-module-gitlab-provider",
+      "version": "0.4.6",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-auth-backend-module-guest-provider": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-auth-backend-module-guest-provider:bs_1.54.9__0.2.22",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:96a12ae84af6a98b1e52b51accf41fa7351bc8f8bc119375267d666e3da782f1"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-auth-backend-module-guest-provider",
+      "version": "0.2.22",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-auth-backend-module-microsoft-provider": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-auth-backend-module-microsoft-provider:bs_1.54.9__0.3.18",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:f7186c65dae60f90fb8733281daa267b75f6e075067937e45c2ad2ed9d49c5b7"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-auth-backend-module-microsoft-provider",
+      "version": "0.3.18",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-auth-backend-module-oidc-provider": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-auth-backend-module-oidc-provider:bs_1.54.9__0.4.20",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:f2343b6337860d6dbdf6f8005c8a7da96c4196d61c0f5686ad04b8d28dad7a2e"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-auth-backend-module-oidc-provider",
+      "version": "0.4.20",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-catalog-backend-module-github-org": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-github-org:bs_1.54.9__0.3.25",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:07def159ed865ef02dc24ee37d09db47bdb8c3d1c39731ca95cb71f67c234846"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-catalog-backend-module-github-org",
+      "version": "0.3.25",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-catalog-backend-module-github": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-github:bs_1.54.9__0.13.5",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:b5a90d692ed0c52bdf25aefcf8d952107f569fc30999d3a2bca5226fa57a5abb"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-catalog-backend-module-github",
+      "version": "0.13.5",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-catalog-backend-module-gitlab-org": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-gitlab-org:bs_1.54.9__0.2.24",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:738394687054792f0f187acf7a7d7746acf9d6b82e103bed47f6ec7d77bbe37b"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-catalog-backend-module-gitlab-org",
+      "version": "0.2.24",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-catalog-backend-module-gitlab": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-gitlab:bs_1.54.9__0.8.7",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:5c81fe80b06b03bd1ef350f7705488d80f9f68543ef88b03500872c5755b6ecd"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-catalog-backend-module-gitlab",
+      "version": "0.8.7",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-catalog-backend-module-ldap": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-ldap:bs_1.54.9__0.12.8",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:4367a8cd28de96652bdb70aec26edd0a651d278a7f413b1380c41d0bdeab23c8"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-catalog-backend-module-ldap",
+      "version": "0.12.8",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-catalog-backend-module-msgraph": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-catalog-backend-module-msgraph:bs_1.54.9__0.10.5",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:ef95940ce7f99a45d58148547127a89b5c88fb913af3adab0a617fb4b035ecf2"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-catalog-backend-module-msgraph",
+      "version": "0.10.5",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-events-backend-module-github": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-events-backend-module-github:bs_1.54.9__0.4.15",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:b91e66bea50ea4c7f1e023d1d89a5cb241adfcdcf91fef3be9aa8bbd5363ae19"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-events-backend-module-github",
+      "version": "0.4.15",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-events-backend-module-gitlab": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-events-backend-module-gitlab:bs_1.54.9__0.3.15",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:e101ebdecb8a924cbf9906fc96ee276d5b9cb7d5de72c60c7d0154d605d70d34"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-events-backend-module-gitlab",
+      "version": "0.3.15",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-kubernetes-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-kubernetes-backend:bs_1.54.9__0.21.10",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:074f73a45f858438b5597d36fc5dbef2388a9ccb1132d5241739b84b35f1a862"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-kubernetes-backend",
+      "version": "0.21.10",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-kubernetes": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-kubernetes:bs_1.54.9__0.12.22",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:1cc920a6ab0332f8f46049f1da2bd432a00a298cbbbd96058d4c697386e42ff1"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-kubernetes",
+      "version": "0.12.22",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-notifications-backend-module-email": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-notifications-backend-module-email:bs_1.54.9__0.3.24",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:38c24c55c1bf587860257fac35faf6832d30749c0fe2f3e4a4f0aa4584ce7a8c"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-notifications-backend-module-email",
+      "version": "0.3.24",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-notifications-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-notifications-backend:bs_1.54.9__0.6.8",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:06a56a4a722c2361905552f760aa6c780c4af94fb5dfe04bb9ee9a5d1cd6a0b7"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-notifications-backend",
+      "version": "0.6.8",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-notifications": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-notifications:bs_1.54.9__0.5.20",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:a99ff5e59eda1055c664a09b3e9096739d7d6f249ed82d8f305aea464b3584b7"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-notifications",
+      "version": "0.5.20",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-org": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-org:bs_1.54.9__0.7.8",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:8d91b0edd233b040bca4360aada3936c709bb368b4d2d8d156511ee1c30900d3"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-org",
+      "version": "0.7.8",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-scaffolder-backend-module-github": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-github:bs_1.54.9__0.9.13",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:39502dbcfd0c0670f6287f2593b75a959b7273ccb449066405c1b6595a923559"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-scaffolder-backend-module-github",
+      "version": "0.9.13",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-scaffolder-backend-module-gitlab": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-scaffolder-backend-module-gitlab:bs_1.54.9__0.11.10",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:30d77e465acf993662dd1e8a73b679cb2ce305a4e9ed9154826b0bd5652039c0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-scaffolder-backend-module-gitlab",
+      "version": "0.11.10",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-signals-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-signals-backend:bs_1.54.9__0.3.18",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:04a339122477b58c533f72de633454d1c95d663aed995aae4cd404ba02de3b0a"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-signals-backend",
+      "version": "0.3.18",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-signals": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-signals:bs_1.54.9__0.0.34",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:82ce5503873fdff9fb3ee6a6b491181e3a8a86bc88d9f4a7e1623525ddc6ba42"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-signals",
+      "version": "0.0.34",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-techdocs-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-techdocs-backend:bs_1.54.9__2.2.5",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:981a278d3d8d33f0f06464dcfa15b7f346468eda93ff6d34e093d9cd91d63b6a"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-techdocs-backend",
+      "version": "2.2.5",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-techdocs-module-addons-contrib": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-techdocs-module-addons-contrib:bs_1.54.9__1.1.39",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:33189795f4b825fccb6f27066673e40ead204460e19b086f85e403fdec484ab1"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-techdocs-module-addons-contrib",
+      "version": "1.1.39",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "backstage-plugin-techdocs": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-plugin-techdocs:bs_1.54.9__1.18.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.9"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:85ec521abf3fb0022806b6c2accb68fda41d200723437c29322641380bc5d169"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage/plugin-techdocs",
+      "version": "1.18.0",
+      "workspace": "backstage",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-bulk-import-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import-backend:bs_1.57.4__9.3.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import-backend:bs_1.57.4__9.3.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-bulk-import-backend",
+      "version": "9.3.0",
+      "workspace": "bulk-import",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-bulk-import": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import:bs_1.57.4__9.3.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import:bs_1.57.4__9.3.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-bulk-import",
+      "version": "9.3.0",
+      "workspace": "bulk-import",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-catalog-backend-module-extensions": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-catalog-backend-module-extensions:bs_1.57.1__1.3.2",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:bab72e68611ed0bb7d9b2dfe89da762dc98becf3dca059cab2a62a748cff5a4a"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-catalog-backend-module-extensions",
+      "version": "1.3.2",
+      "workspace": "extensions",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-extensions-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-extensions-backend:bs_1.57.1__1.3.2",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:f5a59e59b6291ddec7bf0f766cae0c44456b4c24bf87bd017bffbfa35685a05f"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-extensions-backend",
+      "version": "1.3.2",
+      "workspace": "extensions",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-extensions": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-extensions:bs_1.57.1__1.3.2",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:61b1a42fad6bb5b118f8996c2a1fe41d40789f416da02fc8486573403e4f2e91"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-extensions",
+      "version": "1.3.2",
+      "workspace": "extensions",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-global-header": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-global-header:bs_1.54.6__3.1.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.54.6"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:a05c1b392c4b73857966ba31c46526712673d02f6f03c26c1a436a4fef6be435",
+          "fallback": true,
+          "requestedTag": "bs_1.54.6__3.2.1",
+          "resolvedTag": "bs_1.54.6__3.1.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-global-header",
+      "version": "3.1.0",
+      "workspace": "global-header",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-homepage-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-homepage-backend:bs_1.57.4__0.8.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-homepage-backend:bs_1.57.4__0.8.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-homepage-backend",
+      "version": "0.8.0",
+      "workspace": "homepage",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-homepage": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-homepage:bs_1.57.4__3.3.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-homepage:bs_1.57.4__3.3.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-homepage",
+      "version": "3.3.0",
+      "workspace": "homepage",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-intelligent-assistant-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-intelligent-assistant-backend:bs_1.57.1__5.6.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:7897660e4c4824587037d4eea3001acabe4a62a9b8e14bebab3bf9e8625c36c3"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-intelligent-assistant-backend",
+      "version": "5.6.0",
+      "workspace": "intelligent-assistant",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-intelligent-assistant": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-intelligent-assistant:bs_1.57.1__5.6.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:ea5a43a13721c3f938ee760411520bf8f7a80600a90b83b7c649d2aaae966274"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-intelligent-assistant",
+      "version": "5.6.0",
+      "workspace": "intelligent-assistant",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-auth-backend-module-keycloak-provider": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-auth-backend-module-keycloak-provider:bs_1.57.1__0.7.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:1a1585da2ccae692dc1299bbeb359ac16b5d113850d7e36f8b2e4178ce7d7487"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-auth-backend-module-keycloak-provider",
+      "version": "0.7.0",
+      "workspace": "keycloak",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-catalog-backend-module-keycloak": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-catalog-backend-module-keycloak:bs_1.57.1__3.25.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:0a1f3aca5ac147502d61da12ebb2831be2faaab5569554d5531ba637714487cf"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-catalog-backend-module-keycloak",
+      "version": "3.25.1",
+      "workspace": "keycloak",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-orchestrator-backend-module-loki": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-backend-module-loki:bs_1.57.4__1.8.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-backend-module-loki:bs_1.57.4__1.8.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-orchestrator-backend-module-loki",
+      "version": "1.8.0",
+      "workspace": "orchestrator",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-orchestrator-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-backend:bs_1.57.4__8.16.3",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-backend:bs_1.57.4__8.16.3"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-orchestrator-backend",
+      "version": "8.16.3",
+      "workspace": "orchestrator",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets:bs_1.57.4__2.6.3",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator-form-widgets:bs_1.57.4__2.6.3"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-orchestrator-form-widgets",
+      "version": "2.6.3",
+      "workspace": "orchestrator",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-orchestrator": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator:bs_1.57.4__6.7.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-orchestrator:bs_1.57.4__6.7.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-orchestrator",
+      "version": "6.7.0",
+      "workspace": "orchestrator",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scaffolder-backend-module-orchestrator": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scaffolder-backend-module-orchestrator:bs_1.57.4__1.11.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scaffolder-backend-module-orchestrator:bs_1.57.4__1.11.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scaffolder-backend-module-orchestrator",
+      "version": "1.11.0",
+      "workspace": "orchestrator",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-auth-backend-module-pingfederate-provider": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-auth-backend-module-pingfederate-provider:bs_1.57.1__0.5.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:c2ed2785d1135fdfcb2792eae06c7ec51658e01a6e11032fb3e0998852267cb9"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-auth-backend-module-pingfederate-provider",
+      "version": "0.5.0",
+      "workspace": "pingidentity",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-quickstart": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-quickstart:bs_1.57.3__2.4.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.3"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-quickstart:bs_1.57.3__2.4.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-quickstart",
+      "version": "2.4.0",
+      "workspace": "quickstart",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-rbac": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-rbac:bs_1.58.0__3.0.0"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:767cb882e12af9822c8efd73c69f5492f22d7f03acc0c9a8f81d99c1e1ded38c"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-rbac",
+      "version": "3.0.0",
+      "workspace": "rbac",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-scaffolder-backend-module-http-request": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-http-request:bs_1.57.1__1.0.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:fe74276bb8b21d75033b9eaa9a696c9b731df0d9832a8645d62e547b8aaba57e"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-scaffolder-backend-module-http-request",
+      "version": "1.0.0",
+      "workspace": "scaffolder",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-scaffolder-backend-module-kubernetes": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-kubernetes:bs_1.57.1__2.22.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:e5635d77506c136a6b452ad62b5ca2e7accf6a2390b56aac2252106865690426"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-scaffolder-backend-module-kubernetes",
+      "version": "2.22.0",
+      "workspace": "scaffolder",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-scaffolder-backend-module-regex": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-scaffolder-backend-module-regex:bs_1.57.1__2.19.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:e8dc4fd03f4ec3eb8706ae9f8f2e95ef0c49514f53dd3660c0b3270ba0f90273"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-scaffolder-backend-module-regex",
+      "version": "2.19.0",
+      "workspace": "scaffolder",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-catalog-backend-module-scaffolder-relation-processor:bs_1.57.1__2.18.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:af3f9cfc03c42c607a90ac7cc7e2c6e7d922914856d9545cf1af641608a769b0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-catalog-backend-module-scaffolder-relation-processor",
+      "version": "2.18.0",
+      "workspace": "scaffolder-relation-processor",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard-backend-module-dependabot": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-dependabot:bs_1.57.1__1.4.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:ccdc6242d70c2d7f788b605743de144ffa326d4e9afb1bcfe0e816d14feeadb0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-dependabot",
+      "version": "1.4.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard-backend-module-dora": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-dora:bs_1.57.1__0.5.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:18aee1befe861aaf024eda385c858727fe346bb0ce79303a9c37dc72fa6e72e7"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-dora",
+      "version": "0.5.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard-backend-module-filecheck": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-filecheck:bs_1.57.1__1.4.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:5f6f490ae6cd45b46912bde5be99c2ce051ffb75e42d1648ebc86994c899016d"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-filecheck",
+      "version": "1.4.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard-backend-module-github": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-github:bs_1.57.1__4.8.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:7fe0c8f6e7fdf2632879ff58dfcbfa8f64b3c99de82691cab8bd7e95ea53348e"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-github",
+      "version": "4.8.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard-backend-module-jira": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-jira:bs_1.57.1__4.8.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:4687844e8b26207b9c9a49c4893db4bffc971d5b7f29ef7702ceb65005ece164"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-jira",
+      "version": "4.8.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard-backend-module-openssf": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-openssf:bs_1.57.1__2.3.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:0ea379bed5f39e5719fa5aac3efe36c0cb9e99d8d5fea640cae60c0fad22f72e"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-openssf",
+      "version": "2.3.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard-backend-module-sonarqube": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend-module-sonarqube:bs_1.57.1__4.8.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:f1662b5d303d2ca2283522622a25cc8efa9387a4ad17778162c756f49295020e"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard-backend-module-sonarqube",
+      "version": "4.8.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard-backend:bs_1.57.1__4.8.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:ba4be94ff38184efcbdef50ace4c0a252e1d41c2e663fc48e0354cca6af10b11"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard-backend",
+      "version": "4.8.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "red-hat-developer-hub-backstage-plugin-scorecard": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-scorecard:bs_1.57.1__4.8.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:6a0ed85003fd7a1b05515620fe8af5785df779e04952ed529d0606f4f8662fa1"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@red-hat-developer-hub/backstage-plugin-scorecard",
+      "version": "4.8.0",
+      "workspace": "scorecard",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-tech-radar-backend": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tech-radar-backend:bs_1.57.1__1.24.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:846bf809715b1e017f99f45014fff9634e97d61085f6b6c568ff25b761534ea8"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-tech-radar-backend",
+      "version": "1.24.1",
+      "workspace": "tech-radar",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-tech-radar": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-tech-radar:bs_1.57.1__2.0.1",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.1"
+        },
+        "image-metadata-fetch": {
+          "status": "pass",
+          "digest": "sha256:cbc06786e6f3977e281b0dee13c6045acff8320fae5c7f7a93a0f3e77de44796"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-tech-radar",
+      "version": "2.0.1",
+      "workspace": "tech-radar",
+      "overall": "fail"
+    },
+    "backstage-community-plugin-topology": {
+      "stages": {
+        "bootstrap": {
+          "status": "pass",
+          "oci_ref": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-topology:bs_1.57.4__3.2.0",
+          "bs_version_mismatch": true,
+          "reason": "Backstage version mismatch",
+          "expected_version": "1.58.0",
+          "found_version": "1.57.4"
+        },
+        "image-metadata-fetch": {
+          "status": "fail",
+          "reason": "Image not found in registry: ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-topology:bs_1.57.4__3.2.0"
+        },
+        "dpdy": {
+          "status": "fail"
+        }
+      },
+      "package": "@backstage-community/plugin-topology",
+      "version": "3.2.0",
+      "workspace": "topology",
+      "overall": "fail"
+    }
+  },
+  "summary": {
+    "total": 69,
+    "succeeded": 0,
+    "failed": 69
+  },
+  "status": "partial"
+}

@@ -1,0 +1,31 @@
+apiVersion: extensions.backstage.io/v1alpha1
+kind: Package
+metadata:
+  name: backstage-community-plugin-dynatrace
+  namespace: rhdh
+  title: "Dynatrace"
+  links:
+    - url: https://red.ht/rhdh
+      title: Homepage
+    - url: https://github.com/backstage/community-plugins/issues
+      title: Bugs
+    - title: Source Code
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/dynatrace
+  annotations:
+    backstage.io/source-location: url:https://github.com/backstage/community-plugins/tree/main/workspaces/dynatrace
+  tags: []
+spec:
+  packageName: "@backstage-community/plugin-dynatrace"
+  # Tag: bs_1.57.1__11.0.0
+  dynamicArtifact: "oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-dynatrace@sha256:ef28383268cf82be46a1cff0130df5c3c019b0b15e386b610067162d18ba050d"
+  version: 11.0.0
+  backstage:
+    role: frontend-plugin
+    supportedVersions: 1.57.1
+  author: Dynatrace
+  support: community
+  lifecycle: active
+  partOf:
+    - dynatrace-community
+  appConfigNotRequired: true
+  appConfigExamples: []

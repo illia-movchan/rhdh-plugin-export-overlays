@@ -1,0 +1,7 @@
+{
+  "red-hat-developer-hub-backstage-plugin-app-integrations": {
+    "workspacePath": "app-defaults/plugins/app-integrations",
+    "support": "generally-available",
+    "registryReference": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-app-integrations:bs_1.57.4__1.3.0"
+  }
+}

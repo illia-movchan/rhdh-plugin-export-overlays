@@ -1,0 +1,31 @@
+apiVersion: extensions.backstage.io/v1alpha1
+kind: Package
+metadata:
+  name: backstage-community-plugin-nexus-repository-manager
+  namespace: rhdh
+  title: "Nexus Repository Manager"
+  links:
+    - url: https://red.ht/rhdh
+      title: Homepage
+    - url: https://github.com/backstage/community-plugins/issues
+      title: Bugs
+    - title: Source Code
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/nexus-repository-manager
+  annotations:
+    backstage.io/source-location: url:https://github.com/backstage/community-plugins/tree/main/workspaces/nexus-repository-manager
+  tags: []
+spec:
+  packageName: "@backstage-community/plugin-nexus-repository-manager"
+  # Tag: bs_1.58.0__1.30.0
+  dynamicArtifact: "oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-nexus-repository-manager@sha256:6f5dcbf9a8f7c096424d27d064b7e17f49935c68a41ce110fb3d881a108cd52c"
+  version: 1.30.0
+  backstage:
+    role: frontend-plugin
+    supportedVersions: 1.58.0
+  author: Red Hat
+  support: community
+  lifecycle: active
+  partOf:
+    - nexus-repository-manager
+  appConfigNotRequired: true
+  appConfigExamples: []

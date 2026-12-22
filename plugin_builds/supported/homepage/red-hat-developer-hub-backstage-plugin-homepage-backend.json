@@ -1,0 +1,7 @@
+{
+  "red-hat-developer-hub-backstage-plugin-homepage-backend": {
+    "workspacePath": "homepage/plugins/homepage-backend",
+    "support": "generally-available",
+    "registryReference": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-homepage-backend:bs_1.57.4__0.8.0"
+  }
+}

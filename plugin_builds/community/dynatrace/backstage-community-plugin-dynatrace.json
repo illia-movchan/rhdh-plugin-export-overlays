@@ -1,0 +1,9 @@
+{
+  "backstage-community-plugin-dynatrace": {
+    "workspacePath": "dynatrace/plugins/dynatrace",
+    "registryReference": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-dynatrace:bs_1.57.1__11.0.0",
+    "digest": "sha256:ef28383268cf82be46a1cff0130df5c3c019b0b15e386b610067162d18ba050d",
+    "support": "community",
+    "io.backstage.dynamic-packages": "W3siYmFja3N0YWdlLWNvbW11bml0eS1wbHVnaW4tZHluYXRyYWNlIjp7Im5hbWUiOiJAYmFja3N0YWdlLWNvbW11bml0eS9wbHVnaW4tZHluYXRyYWNlLWR5bmFtaWMiLCJ2ZXJzaW9uIjoiMTEuMC4wIiwiYmFja3N0YWdlIjp7InJvbGUiOiJmcm9udGVuZC1wbHVnaW4iLCJwbHVnaW5JZCI6ImR5bmF0cmFjZSIsInBsdWdpblBhY2thZ2VzIjpbIkBiYWNrc3RhZ2UtY29tbXVuaXR5L3BsdWdpbi1keW5hdHJhY2UiXSwiZmVhdHVyZXMiOnsiLi9hbHBoYSI6IkBiYWNrc3RhZ2UvRnJvbnRlbmRQbHVnaW4ifSwic3VwcG9ydGVkLXZlcnNpb25zIjoiMS41Ny4xIn0sImhvbWVwYWdlIjoiaHR0cHM6Ly9iYWNrc3RhZ2UuaW8iLCJyZXBvc2l0b3J5Ijp7InR5cGUiOiJnaXQiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vYmFja3N0YWdlL2NvbW11bml0eS1wbHVnaW5zIiwiZGlyZWN0b3J5Ijoid29ya3NwYWNlcy9keW5hdHJhY2UvcGx1Z2lucy9keW5hdHJhY2UifSwibGljZW5zZSI6IkFwYWNoZS0yLjAifX1d"
+  }
+}

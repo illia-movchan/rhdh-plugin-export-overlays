@@ -1,0 +1,31 @@
+apiVersion: extensions.backstage.io/v1alpha1
+kind: Package
+metadata:
+  name: pagerduty-backstage-plugin
+  namespace: rhdh
+  title: "PagerDuty Frontend"
+  links:
+    - url: https://red.ht/rhdh
+      title: Homepage
+    - url: https://github.com/PagerDuty/backstage-plugins/issues
+      title: Bugs
+    - title: Source Code
+      url: https://github.com/PagerDuty/backstage-plugins/tree/main/plugins/backstage-plugin
+  annotations:
+    backstage.io/source-location: url:https://github.com/PagerDuty/backstage-plugins/tree/main/plugins/backstage-plugin
+  tags: []
+spec:
+  packageName: "@pagerduty/backstage-plugin"
+  # Tag: bs_1.57.1__0.21.1
+  dynamicArtifact: "oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/pagerduty-backstage-plugin@sha256:847b13fa1e9fa7a067a4ee2e9cc9524d7f7363c08185f634e291b6b6ffcd5bb6"
+  version: 0.21.1
+  backstage:
+    role: frontend-plugin
+    supportedVersions: 1.57.1
+  author: Red Hat
+  support: community
+  lifecycle: active
+  partOf:
+    - pagerduty
+  appConfigNotRequired: true
+  appConfigExamples: []

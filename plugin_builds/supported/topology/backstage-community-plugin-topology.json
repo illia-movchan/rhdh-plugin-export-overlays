@@ -1,0 +1,7 @@
+{
+  "backstage-community-plugin-topology": {
+    "workspacePath": "topology/plugins/topology",
+    "support": "generally-available",
+    "registryReference": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-topology:bs_1.57.4__3.2.0"
+  }
+}

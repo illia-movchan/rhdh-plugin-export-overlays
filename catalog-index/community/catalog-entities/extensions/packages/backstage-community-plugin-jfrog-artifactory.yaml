@@ -1,0 +1,31 @@
+apiVersion: extensions.backstage.io/v1alpha1
+kind: Package
+metadata:
+  name: backstage-community-plugin-jfrog-artifactory
+  namespace: rhdh
+  title: "JFrog Artifactory"
+  links:
+    - url: https://red.ht/rhdh
+      title: Homepage
+    - url: https://github.com/backstage/community-plugins/issues
+      title: Bugs
+    - title: Source Code
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/jfrog-artifactory
+  annotations:
+    backstage.io/source-location: url:https://github.com/backstage/community-plugins/tree/main/workspaces/jfrog-artifactory
+  tags: []
+spec:
+  packageName: "@backstage-community/plugin-jfrog-artifactory"
+  # Tag: bs_1.58.0__2.3.0
+  dynamicArtifact: "oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-jfrog-artifactory@sha256:003f04ba24c613c62b0efe352ac616a6a2aa6501dee1b1f63fb1e530251b88fd"
+  version: 2.3.0
+  backstage:
+    role: frontend-plugin
+    supportedVersions: 1.58.0
+  author: Red Hat
+  support: community
+  lifecycle: active
+  partOf:
+    - jfrog-artifactory
+  appConfigNotRequired: true
+  appConfigExamples: []

@@ -1,0 +1,7 @@
+{
+  "red-hat-developer-hub-backstage-plugin-bulk-import": {
+    "workspacePath": "bulk-import/plugins/bulk-import",
+    "support": "generally-available",
+    "registryReference": "ghcr.io/redhat-developer/rhdh-plugin-export-overlays/red-hat-developer-hub-backstage-plugin-bulk-import:bs_1.57.4__9.3.0"
+  }
+}

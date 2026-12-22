@@ -1,0 +1,31 @@
+apiVersion: extensions.backstage.io/v1alpha1
+kind: Package
+metadata:
+  name: backstage-community-plugin-sonarqube
+  namespace: rhdh
+  title: "SonarQube Frontend"
+  links:
+    - url: https://red.ht/rhdh
+      title: Homepage
+    - url: https://github.com/backstage/community-plugins/issues
+      title: Bugs
+    - title: Source Code
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/sonarqube
+  annotations:
+    backstage.io/source-location: url:https://github.com/backstage/community-plugins/tree/main/workspaces/sonarqube
+  tags: []
+spec:
+  packageName: "@backstage-community/plugin-sonarqube"
+  # Tag: bs_1.57.1__1.5.1
+  dynamicArtifact: "oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/backstage-community-plugin-sonarqube@sha256:a2fc527a3a5a1a1bb40efc956ad936f83b47c651e75d3848121a5df4351f91c3"
+  version: 1.5.1
+  backstage:
+    role: frontend-plugin
+    supportedVersions: 1.57.1
+  author: Red Hat
+  support: community
+  lifecycle: active
+  partOf:
+    - sonarqube-catalog-cards
+  appConfigNotRequired: true
+  appConfigExamples: []
